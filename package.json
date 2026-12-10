@@ -1,0 +1,17 @@
+{
+  "name": "devops-catalog",
+  "version": "1.0.0",
+  "description": "Статичний каталог новин факультету з пошуком і фільтром за категорією. Лабораторна робота №7 (CI/CD та DevOps), варіант 13.",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "node --test",
+    "build": "node build.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "main": "index.js"
+}
