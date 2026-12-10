@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { news, getCategories, filterNews } from '../src/catalog.js';
 
 test('empty query returns all news', () => {
-  assert.equal(filterNews(news, '').length, 8);
+  assert.equal(filterNews(news, '').length, 99);
 });
 
 test('search ignores case and spaces', () => {
